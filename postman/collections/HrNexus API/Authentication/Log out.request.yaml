@@ -1,0 +1,7 @@
+$kind: http-request
+name: Log out
+order: 5000
+url: '{{base_url}}/api/user_auth/logged_out'
+method: POST
+auth:
+  type: noauth

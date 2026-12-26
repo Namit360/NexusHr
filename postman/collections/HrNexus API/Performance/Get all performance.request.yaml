@@ -1,0 +1,5 @@
+$kind: http-request
+name: Get all performance
+order: 2000
+url: '{{base_url}}/performance/getAllPerformance'
+method: GET

@@ -1,0 +1,15 @@
+$kind: http-request
+name: Save department
+order: 7000
+url: '{{base_url}}/dept/save'
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "departmentName": "Engineering",
+      "departmentDesc": "Product engineering",
+      "managerId": 1
+    }

@@ -1,0 +1,22 @@
+$kind: http-request
+name: Update leave
+order: 4000
+url: '{{base_url}}/leave/update/:id'
+method: PUT
+pathVariables:
+  - key: id
+    value: '1'
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "employeeId": 1,
+      "leaveType": "ANNUAL",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-03",
+      "reason": "Personal",
+      "status": "PENDING",
+      "approvedBy": 2
+    }

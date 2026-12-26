@@ -1,0 +1,22 @@
+$kind: http-request
+name: Save all departments
+order: 8000
+url: '{{base_url}}/dept/saveall'
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    [
+      {
+        "departmentName": "Engineering",
+        "departmentDesc": "Product engineering",
+        "managerId": 1
+      },
+      {
+        "departmentName": "Engineering",
+        "departmentDesc": "Product engineering",
+        "managerId": 1
+      }
+    ]

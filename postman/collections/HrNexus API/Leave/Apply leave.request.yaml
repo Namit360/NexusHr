@@ -1,0 +1,19 @@
+$kind: http-request
+name: Apply leave
+order: 5000
+url: '{{base_url}}/leave/save'
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "employeeId": 1,
+      "leaveType": "ANNUAL",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-03",
+      "reason": "Personal",
+      "status": "PENDING",
+      "approvedBy": 2
+    }

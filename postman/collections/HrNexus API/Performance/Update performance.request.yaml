@@ -1,0 +1,20 @@
+$kind: http-request
+name: Update performance
+order: 4000
+url: '{{base_url}}/performance/update/:id'
+method: PUT
+pathVariables:
+  - key: id
+    value: '1'
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "employeeId": 1,
+      "reviewerId": 2,
+      "rating": 5,
+      "comments": "Excellent performance",
+      "reviewDate": "2026-11-11"
+    }

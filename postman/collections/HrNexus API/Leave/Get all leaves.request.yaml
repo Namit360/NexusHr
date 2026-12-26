@@ -1,0 +1,5 @@
+$kind: http-request
+name: Get all leaves
+order: 2000
+url: '{{base_url}}/leave/getAllLeaves'
+method: GET

@@ -1,0 +1,30 @@
+$kind: http-request
+name: Save all leaves
+order: 6000
+url: '{{base_url}}/leave/saveall'
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    [
+      {
+        "employeeId": 1,
+        "leaveType": "ANNUAL",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-03",
+        "reason": "Personal",
+        "status": "PENDING",
+        "approvedBy": 2
+      },
+      {
+        "employeeId": 1,
+        "leaveType": "ANNUAL",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-03",
+        "reason": "Personal",
+        "status": "PENDING",
+        "approvedBy": 2
+      }
+    ]

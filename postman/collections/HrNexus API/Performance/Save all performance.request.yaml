@@ -1,0 +1,26 @@
+$kind: http-request
+name: Save all performance
+order: 6000
+url: '{{base_url}}/performance/saveall'
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    [
+      {
+        "employeeId": 1,
+        "reviewerId": 2,
+        "rating": 5,
+        "comments": "Excellent performance",
+        "reviewDate": "2026-11-11"
+      },
+      {
+        "employeeId": 1,
+        "reviewerId": 2,
+        "rating": 5,
+        "comments": "Excellent performance",
+        "reviewDate": "2026-11-11"
+      }
+    ]

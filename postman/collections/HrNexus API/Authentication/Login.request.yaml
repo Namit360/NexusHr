@@ -1,0 +1,16 @@
+$kind: http-request
+name: Login
+order: 2000
+url: '{{base_url}}/api/user_auth/login'
+method: POST
+auth:
+  type: noauth
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "userEmail": "admin@example.com",
+      "password": "ChangeMe123!"
+    }

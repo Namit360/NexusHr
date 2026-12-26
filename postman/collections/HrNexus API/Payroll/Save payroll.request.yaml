@@ -1,0 +1,21 @@
+$kind: http-request
+name: Save payroll
+order: 5000
+url: '{{base_url}}/payroll/save'
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "employeeId": 1,
+      "month": "NOVEMBER",
+      "year": 2026,
+      "basicSalary": 75000,
+      "allowances": 5000,
+      "deductions": 1000,
+      "tax": 8000,
+      "netSalary": 71000,
+      "status": "PROCESSED"
+    }

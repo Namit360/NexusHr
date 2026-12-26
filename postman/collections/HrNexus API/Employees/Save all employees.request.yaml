@@ -1,0 +1,40 @@
+$kind: http-request
+name: Save all employees
+order: 7000
+url: '{{base_url}}/employee/saveall'
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    [
+      {
+        "firstName": "Asha",
+        "lastName": "Rao",
+        "email": "asha@example.com",
+        "phone": 9876543210,
+        "departmentId": 1,
+        "designation": "Engineer",
+        "joining_date": "2026-01-15",
+        "salary": 75000,
+        "status": "ACTIVE",
+        "created_at": "2026-11-11",
+        "updated_at": "2026-11-11",
+        "role": "EMPLOYEE"
+      },
+      {
+        "firstName": "Asha",
+        "lastName": "Rao",
+        "email": "asha@example.com",
+        "phone": 9876543210,
+        "departmentId": 1,
+        "designation": "Engineer",
+        "joining_date": "2026-01-15",
+        "salary": 75000,
+        "status": "ACTIVE",
+        "created_at": "2026-11-11",
+        "updated_at": "2026-11-11",
+        "role": "EMPLOYEE"
+      }
+    ]

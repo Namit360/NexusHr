@@ -1,0 +1,8 @@
+$kind: http-request
+name: Get department by name
+order: 4000
+url: '{{base_url}}/dept/fetchByName/:departmentname'
+method: GET
+pathVariables:
+  - key: departmentname
+    value: 'Engineering'

@@ -1,0 +1,8 @@
+$kind: http-request
+name: Delete department
+order: 5000
+url: '{{base_url}}/dept/delete/:id'
+method: DELETE
+pathVariables:
+  - key: id
+    value: '1'

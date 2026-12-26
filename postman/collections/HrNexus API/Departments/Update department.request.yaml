@@ -1,0 +1,18 @@
+$kind: http-request
+name: Update department
+order: 6000
+url: '{{base_url}}/dept/update/:id'
+method: PUT
+pathVariables:
+  - key: id
+    value: '1'
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "departmentName": "Engineering",
+      "departmentDesc": "Product engineering",
+      "managerId": 1
+    }

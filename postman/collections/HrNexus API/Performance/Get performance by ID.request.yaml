@@ -1,0 +1,8 @@
+$kind: http-request
+name: Get performance by ID
+order: 3000
+url: '{{base_url}}/performance/fetchById/:id'
+method: GET
+pathVariables:
+  - key: id
+    value: '1'

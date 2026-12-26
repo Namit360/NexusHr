@@ -1,0 +1,12 @@
+$kind: collection
+name: HrNexus API
+description: 'Generated from the Spring Boot controllers in HrNexusProject. Protected endpoints inherit bearer authentication; authentication and email endpoints override it with noauth.'
+variables:
+  - key: base_url
+    value: 'http://localhost:1515'
+  - key: token
+    value: ''
+auth:
+  type: bearer
+  credentials:
+    token: '{{token}}'

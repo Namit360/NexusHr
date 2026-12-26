@@ -1,0 +1,28 @@
+$kind: http-request
+name: Save all attendance
+order: 6000
+url: '{{base_url}}/attendance/saveall'
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    [
+      {
+        "employeeId": 1,
+        "date": "2026-11-11",
+        "checkIn": "2026-11-11T09:00:00",
+        "checkOut": "2026-11-11T17:00:00",
+        "status": "PRESENT",
+        "workingHours": "PT8H"
+      },
+      {
+        "employeeId": 1,
+        "date": "2026-11-11",
+        "checkIn": "2026-11-11T09:00:00",
+        "checkOut": "2026-11-11T17:00:00",
+        "status": "PRESENT",
+        "workingHours": "PT8H"
+      }
+    ]

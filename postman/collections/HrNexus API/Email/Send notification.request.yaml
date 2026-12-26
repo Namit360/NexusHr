@@ -1,0 +1,7 @@
+$kind: http-request
+name: Send notification
+order: 2000
+url: '{{base_url}}/api/email/notifications'
+method: POST
+auth:
+  type: noauth
